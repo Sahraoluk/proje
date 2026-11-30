@@ -277,7 +277,7 @@ export const NeighborhoodDetailModal: React.FC<NeighborhoodDetailModalProps> = (
                   </span>
                 </div>
                 <div className="flex flex-wrap items-center gap-2 text-xs">
-                  <span className="text-teal-200/70">Suç Riski Kategorisi:</span>
+                  <span className="text-teal-200/70">Suç Riski:</span>
                   <span
                     className={`font-semibold ${
                       crimeRateCategory === 'Çok Düşük'
@@ -289,7 +289,7 @@ export const NeighborhoodDetailModal: React.FC<NeighborhoodDetailModalProps> = (
                         : 'text-red-400'
                     }`}
                   >
-                    {crimeRateCategory}
+                    {crimeRateCategory} Risk
                   </span>
                   <span className="text-teal-200/60 font-mono">
                     ({crimeIncidentsPer1k} olay / 1.000 kişi)

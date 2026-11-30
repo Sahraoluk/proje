@@ -23,7 +23,6 @@ import { AnkaraMap } from './components/AnkaraMap';
 import { AnalyticsCharts } from './components/AnalyticsCharts';
 import { NeighborhoodCardList } from './components/NeighborhoodCardList';
 import { AboutSection } from './components/AboutSection';
-import { AiAdvisorBar } from './components/AiAdvisorBar';
 import { DistrictSummaryCard } from './components/DistrictSummaryCard';
 import { NeighborhoodDetailModal } from './components/NeighborhoodDetailModal';
 import { ComparisonDrawer } from './components/ComparisonDrawer';
@@ -317,15 +316,7 @@ export default function App() {
 
       {/* 2. Main Content Viewport */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-5 space-y-6">
-        {/* Step 2: AI Neighborhood Advisor Bar at the Very Top */}
-        {activeTab !== 'about' && (
-          <AiAdvisorBar
-            neighborhoods={neighborhoods}
-            onSelectNeighborhood={(n) => setSelectedNeighborhoodId(n.id)}
-          />
-        )}
-
-        {/* Step 3 & 4: Interactive Map with Floating Collapsible FilterControls + Editorial Story Below */}
+        {/* Interactive Map with Floating Collapsible FilterControls + Editorial Story Below */}
         {activeTab === 'map' && (
           <div className="space-y-6">
             <AnkaraMap

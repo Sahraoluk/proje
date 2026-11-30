@@ -306,7 +306,7 @@ export const ComparisonDrawer: React.FC<ComparisonDrawerProps> = ({
                           >
                             <span className="text-teal-200/70 flex items-center gap-1.5">
                               <ShieldAlert className="w-3.5 h-3.5 text-[#e8a0b2]" />
-                              Güvenlik & Asayiş:
+                              Güvenlik Puanı:
                             </span>
                             <div className="flex items-center gap-1.5 font-mono">
                               <strong
@@ -314,10 +314,10 @@ export const ComparisonDrawer: React.FC<ComparisonDrawerProps> = ({
                                   n.safetyScore >= 80 ? 'text-emerald-400' : 'text-[#f3c1cd]'
                                 }
                               >
-                                {n.safetyScore}
+                                {n.safetyScore}/100
                               </strong>
-                              <span className="text-[10px] text-teal-200/60">
-                                ({n.crimeRateCategory})
+                              <span className="text-[10px] text-teal-200/75">
+                                (Risk: {n.crimeRateCategory})
                               </span>
                               {safetyWinnerId === n.id && (
                                 <Check className="w-3.5 h-3.5 text-emerald-400" />

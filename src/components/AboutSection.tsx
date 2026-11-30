@@ -281,10 +281,9 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
             </div>
             <p className="text-xs sm:text-sm text-teal-100/80 leading-relaxed">
               Uygulama React, TypeScript, Tailwind CSS ve Leaflet altyapısı üzerinde tamamen
-              istemci taraflı çalışacak şekilde tasarlanmıştır. Dış harita ve rota sorguları
-              tarayıcı belleğinde önbelleklenir; AI Mahalle Danışmanı API kotası dolduğunda veya
-              anahtar tanımlı olmadığında yerel çok-kriterli eşleştirme motoruna kesintisiz geçiş
-              yapar.
+              istemci taraflı çalışacak şekilde tasarlanmıştır. Dış harita, konum doğrulama ve
+              rota süresi sorguları tarayıcı belleğinde önbelleklenerek hızlı ve kesintisiz bir
+              deneyim sunar.
             </p>
           </div>
         </div>

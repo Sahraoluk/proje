@@ -370,7 +370,7 @@ export const NeighborhoodCardList: React.FC<NeighborhoodCardListProps> = ({
                   <div className="flex items-center justify-between">
                     <span className="text-teal-200/70 flex items-center gap-1.5">
                       <ShieldAlert className="w-3.5 h-3.5 text-[#e8a0b2]" />
-                      Güvenlik & Asayiş:
+                      Güvenlik Puanı:
                     </span>
                     <span
                       style={{
@@ -378,7 +378,7 @@ export const NeighborhoodCardList: React.FC<NeighborhoodCardListProps> = ({
                         fontWeight: 'bold',
                       }}
                     >
-                      {n.safetyScore}/100 ({n.crimeRateCategory})
+                      {n.safetyScore}/100 · Risk: {n.crimeRateCategory}
                     </span>
                   </div>
 

@@ -318,12 +318,12 @@ export const AnalyticsCharts: React.FC<AnalyticsChartsProps> = ({
                 {/* Progress meters */}
                 <div className="space-y-1.5 text-[11px] font-mono">
                   <div className="flex items-center justify-between text-teal-200/70">
-                    <span>Güvenlik:</span>
+                    <span>Güvenlik Puanı:</span>
                     <span
                       className="font-bold"
                       style={{ color: getScoreColor(n.safetyScore, dangerous) }}
                     >
-                      {n.safetyScore} ({n.crimeRateCategory})
+                      {n.safetyScore}/100 · Risk: {n.crimeRateCategory}
                     </span>
                   </div>
                   <div className="flex items-center justify-between text-teal-200/70">
