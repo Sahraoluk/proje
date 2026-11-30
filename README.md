@@ -9,10 +9,6 @@ Mahalle güvenlik puanları
 
 Etkileşimli Harita & Raylı Sistemler: Renk kodlu güvenlik pinleri, haritada açılıp kapanabilen M1-M4 Metro, Ankaray ve Başkentray hatları, Ankara dışı bir yere tıklama olduğunda uyarı verme.
 
-AI Mahalle Danışmanı: Doğal dildeki aramaları analiz ederek bütçe ve beklentilere en uygun 3 mahalleyi gerekçeleriyle öneren yapay zeka desteği.
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/67c2709b-e73a-4350-babc-5195777676a0" />
-
-
 Mesafe & Sıralama Analizi: Kızılay, üniversite kampüsleri ve hastaneler gibi referans noktalara kuş uçuşu mesafe (km) hesaplama, gelişmiş sıralama seçenekleri ve 25 ilçeye özel özet kartlar.
 
 Yeni Arayüz & Özel Logo: Uzun incelemelerde göz yormayan Midnight Teal & Terracotta (gece petrolü ve sıcak bakır) teması ile Atakule ve kalkan silüetini birleştiren yeni logo tasarımı.
